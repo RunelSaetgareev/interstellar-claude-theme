@@ -1,5 +1,7 @@
 # Event horizon: a deep-space theme for Claude
 
+![Event horizon theme in the Claude desktop app](screenshots/theme.png)
+
 A dark, cinematic theme for the Claude desktop app's Code tab. An animated black hole with a glowing accretion disk sits behind your conversation, with drifting stars, slow wandering nebula clouds, occasional shooting stars and dust orbiting the black hole. Panels are lightly frosted so the scene shows through, and messages sit on dark glass so text stays readable.
 
 The nebulas run on the GPU and the app pauses the animation automatically if it ever runs too slowly. Under Reduce Motion the scene is shown still.

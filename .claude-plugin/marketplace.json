@@ -1,0 +1,5 @@
+{
+  "name": "interstellar-claude-theme",
+  "owner": { "name": "RunelSaetgareev" },
+  "plugins": [{ "name": "event-horizon", "source": "./" }]
+}

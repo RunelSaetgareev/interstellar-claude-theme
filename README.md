@@ -1,4 +1,4 @@
-# Event horizon for Codex and Claude
+# Event horizon for Codex, Claude and Google
 
 A deep-space theme with amber accents, cool white text and a near-black background. Codex desktop uses a static palette. Claude adds an animated black hole and drifting stars.
 
@@ -11,6 +11,19 @@ If you already have a `[desktop]` section, set `appearanceTheme = "dark"` inside
 Restart the app if the colors don't change immediately. This preset changes the desktop interface, including diff and skill colors. It leaves terminal and syntax highlighting settings alone.
 
 To undo, restore your previous appearance settings or remove the added theme block and `appearanceTheme` line.
+
+## Chrome extensions
+
+Two independent extensions bring the animated black hole, stars and nebula clouds to the browser.
+
+- **Google** themes Search and the home page on `www.google.com`, `www.google.es` and `www.google.co.uk`. It also replaces Chrome’s new tab page with a themed Google search form.
+- **Claude Web** themes `claude.ai`.
+
+Use the extension’s toolbar popup to change animation speed or background brightness. Set speed to zero to pause the scene. The extensions also respect the system Reduce Motion setting.
+
+Download your extension from [GitHub Releases](https://github.com/RunelSaetgareev/interstellar-claude-theme/releases) and unzip it. Open `chrome://extensions`, turn on **Developer mode**, and use **Load unpacked** to select the extracted extension folder containing `manifest.json`. Refresh any open Google or Claude tabs. To uninstall, use **Remove** on the same Chrome extensions page.
+
+To build both from source, run `node chrome/build.mjs` from the repository root. The unpacked extensions will be in `chrome-dist/`.
 
 ## Claude
 

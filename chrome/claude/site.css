@@ -1,0 +1,27 @@
+html.event-horizon {
+  background: #020306 !important;
+  color-scheme: dark;
+}
+.event-horizon body {
+  isolation: isolate;
+  background: transparent !important;
+  color: #eaeef5;
+  --bg-000: 219 38% 8%;
+  --bg-100: 220 38% 7%;
+  --bg-200: 219 32% 11%;
+  --bg-300: 219 31% 15%;
+  --text-000: 218 35% 94%;
+  --text-100: 218 35% 94%;
+  --text-200: 216 22% 81%;
+  --text-300: 217 18% 72%;
+  --accent-main-100: 32 100% 74%;
+  --accent-main-200: 32 94% 69%;
+}
+.event-horizon :is(body > div, main, main > .bg-bg-100, main > .bg-bg-000) {
+  background-color: transparent !important;
+}
+.event-horizon :is(nav.bg-bg-200, aside, [data-testid="user-message"], [data-testid="composer"]) {
+  background-color: #0a0e15e8;
+  backdrop-filter: blur(8px);
+}
+.event-horizon [contenteditable="true"] { caret-color: #ffbf78; }

@@ -1,2 +1,5 @@
 .DS_Store
 .claude-plugin/types/
+
+# Local Chrome extension builds
+/chrome-dist/

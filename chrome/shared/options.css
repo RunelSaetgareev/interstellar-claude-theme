@@ -1,0 +1,13 @@
+:root {
+  color-scheme: dark;
+  color: #eaeef5;
+  background: #0a0e15;
+  font: 14px system-ui, sans-serif;
+  accent-color: #ffbf78;
+}
+body { width: clamp(240px, 85vw, 320px); padding: 18px; margin: auto; }
+h1 { margin: 0 0 24px; font-size: 20px; }
+label { display: flex; justify-content: space-between; gap: 1em; }
+input { width: 100%; margin: 8px 0 20px; }
+output { color: #ffbf78; }
+#status:empty { display: none; }

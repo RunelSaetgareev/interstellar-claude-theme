@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Event Horizon for Google",
+  "version": "1.0.0",
+  "description": "An animated black hole and deep-space palette for Google Search and Chrome’s new tab.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "options.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/*",
+        "https://www.google.es/*",
+        "https://www.google.co.uk/*"
+      ],
+      "css": [
+        "site.css"
+      ],
+      "js": [
+        "scene.js"
+      ],
+      "include_globs": [
+        "https://www.google.com/",
+        "https://www.google.com/?*",
+        "https://www.google.com/search",
+        "https://www.google.com/search?*",
+        "https://www.google.com/webhp",
+        "https://www.google.com/webhp?*",
+        "https://www.google.es/",
+        "https://www.google.es/?*",
+        "https://www.google.es/search",
+        "https://www.google.es/search?*",
+        "https://www.google.es/webhp",
+        "https://www.google.es/webhp?*",
+        "https://www.google.co.uk/",
+        "https://www.google.co.uk/?*",
+        "https://www.google.co.uk/search",
+        "https://www.google.co.uk/search?*",
+        "https://www.google.co.uk/webhp",
+        "https://www.google.co.uk/webhp?*"
+      ]
+    }
+  ],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Event Horizon for Claude Web",
+  "version": "1.0.0",
+  "description": "An animated black hole and deep-space palette for Claude on the web.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "options.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*"
+      ],
+      "css": [
+        "site.css"
+      ],
+      "js": [
+        "scene.js"
+      ]
+    }
+  ]
+}

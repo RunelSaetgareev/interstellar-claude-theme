@@ -1,0 +1,40 @@
+html.event-horizon {
+  background: #020306 !important;
+  color-scheme: dark;
+}
+.event-horizon body {
+  isolation: isolate;
+}
+.event-horizon body:not(:has(#xe7COe)) {
+  isolation: isolate;
+  background: transparent !important;
+  color: #eaeef5;
+  --xhUGwc: #eaeef5;
+  --IXoxUe: #b6c0cf;
+  --bbQxAb: #a9c8ff;
+  --YLNNHc: #d3b9fa;
+  --gS5jXb: #a9c8ff;
+  --mXZkqc: #131925;
+  --aYn2S: #101620;
+  --gVrdQ: #101620;
+}
+.event-horizon :is(#searchform, #top_nav, #appbar, #center_col, #cnt, #rcnt) {
+  background-color: transparent !important;
+}
+.event-horizon :is(.RNNXgb, .aajZCb, #bres, #rhs .kp-wholepage, #footcnt, .c93Gbe, .uU7dJb, .KxwPGc) {
+  background-color: #0a0e15ee !important;
+  color: #eaeef5 !important;
+}
+.event-horizon :is(.RNNXgb, .g, .MjjYud > div) {
+  backdrop-filter: blur(8px);
+}
+.event-horizon #rso > :is(.MjjYud, .g) {
+  background: #070a10c9;
+  border-radius: 12px;
+}
+.event-horizon :is(textarea[name=q], input[name=q], .st, .VwiC3b, .IsZvec, .LC20lb, .z1asCe, .sbl1) {
+  color: #eaeef5 !important;
+}
+.event-horizon #search a:link h3 { color: #a9c8ff !important; }
+.event-horizon #search a:visited h3 { color: #d3b9fa !important; }
+.event-horizon a:focus-visible, .event-horizon button:focus-visible { outline: 2px solid #ffbf78; }

@@ -1,4 +1,18 @@
-# Event horizon: a deep-space theme for Claude
+# Event horizon for Codex and Claude
+
+A deep-space theme with amber accents, cool white text and a near-black background. Codex desktop uses a static palette. Claude adds an animated black hole and drifting stars.
+
+## Codex desktop
+
+Open [event-horizon.toml](codex/event-horizon.toml) and merge it into `~/.codex/config.toml` (or `$CODEX_HOME/config.toml` if set). Back up your existing appearance settings first.
+
+If you already have a `[desktop]` section, set `appearanceTheme = "dark"` inside it. Add the `[desktop.appearanceDarkChromeTheme]` block at the end of the file, replacing any previous version of that block. Keep other desktop settings intact.
+
+Restart the app if the colors don't change immediately. This preset changes the desktop interface, including diff and skill colors. It leaves terminal and syntax highlighting settings alone.
+
+To undo, restore your previous appearance settings or remove the added theme block and `appearanceTheme` line.
+
+## Claude
 
 ![Event horizon theme in the Claude desktop app](screenshots/theme.png)
 
@@ -6,9 +20,9 @@ A dark, cinematic theme for the Claude desktop app's Code tab. An animated black
 
 The nebulas run on the GPU and the app pauses the animation automatically if it ever runs too slowly. Under Reduce Motion the scene is shown still.
 
-This is an unofficial fan-made theme inspired by the look of space films. It is not affiliated with any film studio or with Anthropic.
+This is an unofficial fan-made theme inspired by the look of space films. It is not affiliated with any film studio, Anthropic or OpenAI.
 
-## Install
+### Install
 
 At the prompt of a terminal Claude Code session:
 
@@ -26,7 +40,7 @@ In the desktop app, where `/plugin` does not run: click + next to the prompt box
 
 The theme applies to every new session after installing. It draws in the desktop and mobile apps; the terminal does not show themes.
 
-## Uninstall
+### Uninstall
 
 ```
 claude plugin uninstall event-horizon

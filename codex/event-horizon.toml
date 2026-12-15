@@ -1,0 +1,12 @@
+[desktop]
+appearanceTheme = "dark"
+
+[desktop.appearanceDarkChromeTheme]
+accent = "#ffbf78"
+accentSource = "custom"
+surface = "#05070b"
+ink = "#eaeef5"
+contrast = 60
+opaqueWindows = true
+fonts = { ui = "system-ui", code = "ui-monospace" }
+semanticColors = { diffAdded = "#7fd8ac", diffRemoved = "#f39274", skill = "#a993e8" }
